@@ -2,6 +2,87 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-11-30-hk-optics-rally",
+      "label": "舜宇光学（港股）",
+      "value": "69.20 港元",
+      "delta": "+6.87%",
+      "asof": "11-30 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-hk-optics-rally",
+      "label": "恒生指数",
+      "value": "22902.43 点",
+      "delta": "+0.92%",
+      "asof": "11-30 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-hk-optics-rally",
+      "label": "瑞声科技（港股）",
+      "value": "36.00 港元",
+      "delta": "+7.59%",
+      "asof": "11-30 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-ashare-optics-rally",
+      "label": "联创电子（A股）",
+      "value": "5.54 元",
+      "delta": "+7.57%",
+      "asof": "11-30 收盘",
+      "source": "深交所/新浪/腾讯",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-ashare-optics-rally",
+      "label": "蓝特光学（A股）",
+      "value": "44.96 元",
+      "delta": "+5.10%",
+      "asof": "11-30 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-ashare-optics-rally",
+      "label": "上证指数",
+      "value": "3674.49 点",
+      "delta": "+1.89%",
+      "asof": "11-30 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-tw-lens-rally",
+      "label": "玉晶光（台股）",
+      "value": "778 新台币",
+      "delta": "+9.89%",
+      "asof": "11-30 收盘",
+      "source": "台湾证交所",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-tw-lens-rally",
+      "label": "大立光（台股）",
+      "value": "4590 新台币",
+      "delta": "+8.38%",
+      "asof": "11-30 收盘",
+      "source": "台湾证交所",
+      "dir": 1
+    },
+    {
+      "id": "2026-11-30-tw-lens-rally",
+      "label": "台股加权指数",
+      "value": "41119.55 点",
+      "delta": "+4.61%",
+      "asof": "11-30 收盘",
+      "source": "台湾证交所",
+      "dir": 1
+    },
+    {
       "id": "2026-11-27-hk-optics-rally",
       "label": "舜宇光学（港股）",
       "value": "64.75 港元",
