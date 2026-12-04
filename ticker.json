@@ -2,6 +2,105 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-04-ashare-optics-selloff",
+      "label": "影石创新（A股）",
+      "value": "103.72 元",
+      "delta": "-9.01%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-ashare-optics-selloff",
+      "label": "蓝特光学（A股）",
+      "value": "40.66 元",
+      "delta": "-7.59%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-ashare-optics-selloff",
+      "label": "宇瞳光学（A股）",
+      "value": "14.05 元",
+      "delta": "-6.83%",
+      "asof": "12-04 收盘",
+      "source": "深交所/新浪/腾讯",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-ashare-optics-selloff",
+      "label": "水晶光电（A股）",
+      "value": "21.54 元",
+      "delta": "-5.28%",
+      "asof": "12-04 收盘",
+      "source": "深交所/新浪/腾讯",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-ashare-optics-selloff",
+      "label": "上证指数",
+      "value": "3618.69 点",
+      "delta": "-1.24%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-aac-close-drop",
+      "label": "瑞声科技（港股）",
+      "value": "33.86 港元",
+      "delta": "-6.05%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-aac-close-drop",
+      "label": "舜宇光学（港股）",
+      "value": "64.85 港元",
+      "delta": "-1.82%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-aac-close-drop",
+      "label": "恒生指数",
+      "value": "22272.52 点",
+      "delta": "-1.17%",
+      "asof": "12-04 收盘",
+      "source": "新浪/腾讯行情",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-tw-lens-selloff",
+      "label": "玉晶光（台股）",
+      "value": "779 新台币",
+      "delta": "-5.23%",
+      "asof": "12-04 收盘",
+      "source": "台湾证交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-tw-lens-selloff",
+      "label": "大立光（台股）",
+      "value": "4425 新台币",
+      "delta": "-4.84%",
+      "asof": "12-04 收盘",
+      "source": "台湾证交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-04-tw-lens-selloff",
+      "label": "台股加权指数",
+      "value": "40963.46 点",
+      "delta": "-2.57%",
+      "asof": "12-04 收盘",
+      "source": "台湾证交所",
+      "dir": -1
+    },
+    {
       "id": "2026-12-03-tw-lens-rally",
       "label": "大立光（台股）",
       "value": "4650 新台币",
