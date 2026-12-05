@@ -2,6 +2,33 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-05-largan-nov-revenue",
+      "label": "大立光 11月营收",
+      "value": "49.79 亿新台币",
+      "delta": "-6.28%",
+      "asof": "11月",
+      "source": "公开资讯观测站",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-05-largan-nov-revenue",
+      "label": "大立光 前11月营收",
+      "value": "557.07 亿新台币",
+      "delta": "+0.32%",
+      "asof": "1–11月",
+      "source": "公开资讯观测站",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-05-lante-first-buyback",
+      "label": "蓝特光学首次回购",
+      "value": "12.7 万股",
+      "delta": "519.27 万元",
+      "asof": "12-04 买入",
+      "source": "蓝特光学公告",
+      "dir": 1
+    },
+    {
       "id": "2026-12-04-ashare-optics-selloff",
       "label": "影石创新（A股）",
       "value": "103.72 元",
