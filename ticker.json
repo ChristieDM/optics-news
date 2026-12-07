@@ -2,6 +2,42 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-07-tw-lens-selloff",
+      "label": "玉晶光收盘",
+      "value": "702 新台币",
+      "delta": "−9.88%",
+      "asof": "12-07",
+      "source": "台交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-07-tw-lens-selloff",
+      "label": "大立光收盘",
+      "value": "4105 新台币",
+      "delta": "−7.23%",
+      "asof": "12-07",
+      "source": "台交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-07-ashare-optics-selloff",
+      "label": "联创电子收盘",
+      "value": "5.49 元",
+      "delta": "−10.00%",
+      "asof": "12-07",
+      "source": "深交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-07-ashare-optics-selloff",
+      "label": "蓝特光学收盘",
+      "value": "38.08 元",
+      "delta": "−6.35%",
+      "asof": "12-07",
+      "source": "新浪/腾讯",
+      "dir": -1
+    },
+    {
       "id": "2026-12-05-largan-nov-revenue",
       "label": "大立光 11月营收",
       "value": "49.79 亿新台币",
