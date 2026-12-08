@@ -2,6 +2,51 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-07-genius-nov-revenue",
+      "label": "玉晶光 11 月营收",
+      "value": "21.15 亿新台币",
+      "delta": "−6.78%",
+      "asof": "12-07",
+      "source": "公开资讯观测站",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-08-ashare-optics-split",
+      "label": "欧菲光收盘",
+      "value": "5.78 元",
+      "delta": "+10.10%",
+      "asof": "12-08",
+      "source": "深交所",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-08-ashare-optics-split",
+      "label": "影石创新收盘",
+      "value": "114.83 元",
+      "delta": "+7.13%",
+      "asof": "12-08",
+      "source": "新浪/腾讯",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-08-ashare-optics-split",
+      "label": "联创电子收盘",
+      "value": "4.94 元",
+      "delta": "−10.02%",
+      "asof": "12-08",
+      "source": "深交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-08-cowell-close-rally",
+      "label": "高伟电子收盘",
+      "value": "21.26 港元",
+      "delta": "+5.25%",
+      "asof": "12-08",
+      "source": "新浪/腾讯",
+      "dir": 1
+    },
+    {
       "id": "2026-12-07-tw-lens-selloff",
       "label": "玉晶光收盘",
       "value": "702 新台币",
