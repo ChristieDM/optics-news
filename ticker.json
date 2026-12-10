@@ -2,6 +2,24 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-09-qtech-nov",
+      "label": "丘钛 11 月摄像头模组",
+      "value": "2179.4 万件",
+      "delta": "−42.7%",
+      "asof": "11月",
+      "source": "港交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-10-insta360-close-rally",
+      "label": "影石创新收盘",
+      "value": "120.82 元",
+      "delta": "+6.96%",
+      "asof": "12-10",
+      "source": "新浪/腾讯",
+      "dir": 1
+    },
+    {
       "id": "2026-12-09-ashare-optics-split",
       "label": "欧菲光收盘",
       "value": "6.36 元",
