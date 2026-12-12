@@ -2,6 +2,24 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-11-rayneo-io-plus",
+      "label": "雷鸟全彩光引擎体积",
+      "value": "0.15cm³",
+      "delta": "较上一代缩小近 60%",
+      "asof": "12-11",
+      "source": "雷鸟/新浪科技",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-11-rayneo-io-plus",
+      "label": "雷鸟 iO+ 重量",
+      "value": "约 45 克",
+      "delta": "春季上市",
+      "asof": "12-11",
+      "source": "雷鸟/IT之家",
+      "dir": 1
+    },
+    {
       "id": "2026-12-11-tw-lens-selloff",
       "label": "玉晶光收盘",
       "value": "627 新台币",
