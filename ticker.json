@@ -2,6 +2,42 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-18-largan-close-drop",
+      "label": "大立光收盘",
+      "value": "4,030 新台币",
+      "delta": "−5.84%",
+      "asof": "12-18",
+      "source": "台交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-18-largan-close-drop",
+      "label": "玉晶光收盘",
+      "value": "676 新台币",
+      "delta": "−1.46%",
+      "asof": "12-18",
+      "source": "台交所",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-17-oneplus-turbo-7",
+      "label": "一加 Turbo 7 Pro 首销优惠价",
+      "value": "3699 元起",
+      "delta": "12/17 发布",
+      "asof": "12-17",
+      "source": "新华网",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-17-oneplus-turbo-7",
+      "label": "一加 Turbo 7 首销优惠价",
+      "value": "2649 元起",
+      "delta": "12/17 发布",
+      "asof": "12-17",
+      "source": "新华网",
+      "dir": 1
+    },
+    {
       "id": "2026-12-17-tw-lens-rally",
       "label": "玉晶光收盘",
       "value": "686 新台币",
