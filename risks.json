@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 18:14（北京时间）",
+  "updated": "2026-12-19 17:58（北京时间）",
   "subs": [
     "政策与地缘",
     "上下游供应链",
@@ -7,6 +7,81 @@
     "竞争格局"
   ],
   "items": [
+    {
+      "id": "risk-2026-12-14-us-hr11410-display-tariff",
+      "date": "2026-12-14",
+      "sub": "政策与地缘",
+      "title": "美众议院提案 H.R. 11410：拟对含「受关注外国实体」OLED/微显示屏的手机征 200 美元、AR/VR 征 300 美元关税",
+      "summary": "美国众议员 John Moolenaar 于 12/14 提出 H.R. 11410《2026 年强化美国电子法案》并提交筹款委员会：拟在现行关税外，对含「受关注外国实体」制造的 OLED 或微显示屏（不含模组贴合工序）的手机（HTS 8517.13.00）加征 200 美元/块、AR/VR/MR/XR 设备加征 300 美元/块关税，法案若成法将于生效满一年后适用。目前仅处于提案阶段，尚未表决，对舜宇属间接政策风险，订单不能由此推断。",
+      "impact": "利空",
+      "severity": "中",
+      "source": "美国国会（Congress.gov）",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11410/text",
+      "next": "观察第 119 届国会余期及新一届国会筹款委员会是否推进审议",
+      "factcheck": {
+        "status": "已核实",
+        "checked": "2026-12-19 17:58",
+        "note": "12/14 提出，此前未收录，今日补录；核对 Congress.gov 法案原文与 GovLens 报道一致。",
+        "sources": [
+          "美国国会 Congress.gov",
+          "GovLens"
+        ],
+        "points": [
+          {
+            "claim": "12/14 由众议员 John Moolenaar 提出并提交筹款委员会，法案名为 Bolstering Our Electronics Act of 2026（H.R. 11410）",
+            "verdict": "一致",
+            "source": "Congress.gov",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11410/text"
+          },
+          {
+            "claim": "拟对含受关注外国实体制造的 OLED/微显示屏的手机加征 200 美元/块、AR/VR/MR/XR 设备加征 300 美元/块额外关税，成法满一年后生效",
+            "verdict": "一致",
+            "source": "Congress.gov",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11410/text"
+          },
+          {
+            "claim": "GovLens 12/17 报道该法案拟对手机与 VR/AR 显示屏加征最高 300 美元单件关税",
+            "verdict": "一致",
+            "source": "GovLens",
+            "url": "https://www.govlens.us/headlines/article/1897/bill-would-slap-new-tariffs-on-phone-vr-displays-from-china"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risk-2026-12-02-idc-memory-2027",
+      "date": "2026-12-02",
+      "sub": "上下游供应链",
+      "title": "IDC 预警存储危机延续至 2028 年下半年：全球手机出货 2026 年料降 14.0%、2027 年再降 12.6% 至 9.53 亿部",
+      "summary": "IDC 12/2 官方博客称，AI 数据中心长期协议已锁走约半数 DRAM/NAND 产能，推高终端成本并压制消费需求：预计全球智能手机 2026 年出货降 14.0% 至 10.9 亿部，2027 年再降 12.6% 至 9.53 亿部（2012 年以来首次跌破 10 亿部），且存储紧缺在 2028 年下半年之前难以缓解。手机总盘连续两年双位数收缩对光学产业链出货构成中期需求风险，但不直接等同于舜宇单一份额变化。",
+      "impact": "利空",
+      "severity": "高",
+      "source": "IDC 官方博客",
+      "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "factcheck": {
+        "status": "已核实",
+        "checked": "2026-12-19 17:58",
+        "note": "12/2 发布，此前未收录，今日补录；核对 IDC 官方博客原文及 Android Authority 报道一致。",
+        "sources": [
+          "IDC",
+          "Android Authority"
+        ],
+        "points": [
+          {
+            "claim": "IDC 预测 2026 年全球手机出货降 14.0% 至 10.9 亿部、2027 年再降 12.6% 至 9.53 亿部，2012 年以来首次跌破 10 亿部",
+            "verdict": "一致",
+            "source": "IDC 官方博客",
+            "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+          },
+          {
+            "claim": "AI 订单锁走约半数存储产能，IDC 预计 2028 年下半年之前存储危机难以缓解",
+            "verdict": "一致",
+            "source": "IDC 官方博客",
+            "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+          }
+        ]
+      }
+    },
     {
       "id": "risk-2026-11-24-mofcom-59-pause-46",
       "date": "2026-11-24",
