@@ -2,19 +2,28 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-21-aac-close-rally",
+      "label": "瑞声科技（02018）",
+      "value": "36.32 港元",
+      "delta": "+7.20%",
+      "asof": "12-21",
+      "source": "新浪/腾讯/Yahoo",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-21-aac-close-rally",
+      "label": "舜宇光学（02382）",
+      "value": "67.80 港元",
+      "delta": "+1.65%",
+      "asof": "12-21",
+      "source": "新浪/腾讯/Yahoo",
+      "dir": 1
+    },
+    {
       "id": "2026-12-02-idc-smartphone-2027-forecast",
       "label": "IDC 2026 手机预测",
       "value": "10.9 亿部",
       "delta": "−14.0%",
-      "asof": "12-02",
-      "source": "IDC",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-02-idc-smartphone-2027-forecast",
-      "label": "IDC 2027 手机预测",
-      "value": "9.53 亿部",
-      "delta": "−12.6%",
       "asof": "12-02",
       "source": "IDC",
       "dir": -1
@@ -26,15 +35,6 @@
       "delta": "1GM5P 4K",
       "asof": "12-16",
       "source": "Rokid/Unwire",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-15-sunny-board-appointment",
-      "label": "舜宇新任执行董事",
-      "value": "王忠伟",
-      "delta": "2027/1/1 生效",
-      "asof": "12-15",
-      "source": "港交所",
       "dir": 1
     }
   ]
