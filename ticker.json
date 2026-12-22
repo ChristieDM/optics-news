@@ -2,39 +2,39 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-21-aac-close-rally",
-      "label": "瑞声科技（02018）",
-      "value": "36.32 港元",
-      "delta": "+7.20%",
-      "asof": "12-21",
+      "id": "2026-12-22-qtech-rally-insta360-drop",
+      "label": "丘钛科技（01478）",
+      "value": "3.79 港元",
+      "delta": "+8.29%",
+      "asof": "12-22",
       "source": "新浪/腾讯/Yahoo",
       "dir": 1
     },
     {
-      "id": "2026-12-21-aac-close-rally",
-      "label": "舜宇光学（02382）",
-      "value": "67.80 港元",
-      "delta": "+1.65%",
-      "asof": "12-21",
-      "source": "新浪/腾讯/Yahoo",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-02-idc-smartphone-2027-forecast",
-      "label": "IDC 2026 手机预测",
-      "value": "10.9 亿部",
-      "delta": "−14.0%",
-      "asof": "12-02",
-      "source": "IDC",
+      "id": "2026-12-22-qtech-rally-insta360-drop",
+      "label": "影石创新（688775）",
+      "value": "108.60 元",
+      "delta": "−5.10%",
+      "asof": "12-22",
+      "source": "新浪财经",
       "dir": -1
     },
     {
-      "id": "2026-12-16-rokid-glasses-2-hk",
-      "label": "Rokid Glasses 2 港版",
-      "value": "HK$5,088",
-      "delta": "1GM5P 4K",
-      "asof": "12-16",
-      "source": "Rokid/Unwire",
+      "id": "2026-12-22-qtech-rally-insta360-drop",
+      "label": "舜宇光学（02382）",
+      "value": "67.85 港元",
+      "delta": "+0.07%",
+      "asof": "12-22",
+      "source": "新浪/腾讯/Yahoo",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-21-huawei-mate-x8-z10-kit",
+      "label": "华为睿影 Z10 套装",
+      "value": "24,499 元",
+      "delta": "10 倍连续光变",
+      "asof": "12-21",
+      "source": "华为官网",
       "dir": 1
     }
   ]
