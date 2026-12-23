@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 18:05（北京时间）",
+  "updated": "2026-12-23 18:05（北京时间）",
   "subs": [
     "政策与地缘",
     "上下游供应链",
@@ -7,6 +7,38 @@
     "竞争格局"
   ],
   "items": [
+    {
+      "id": "risk-2026-12-23-counterpoint-india-2027-memory",
+      "date": "2026-12-23",
+      "sub": "上下游供应链",
+      "title": "Counterpoint 预警印度手机出货 2027 年再降 4%（2026 年料跌 17%），存储涨价 5 倍挤压中低端需求",
+      "summary": "Counterpoint Research 12/23 发布印度智能手机展望称，受过去一年存储芯片价格上涨约 5 倍及整机继续提价影响，印度市场在 2026 年预计大跌 17% 后，2027 年出货量料再降 4%，其中 2027 年上半年仍将出现两位数下滑、下半年才望温和企稳。结构上，1.5 万卢比以下机型占比预计从 2025 年逾 40% 骤降至 2027 年约 10%，2 万卢比以下占比从 62% 腰斩至约 31%，入门与大众机光学用量面临持续收缩；该报告属行业需求预警，未披露舜宇订单变化，订单不能由此推断。",
+      "impact": "利空",
+      "severity": "中",
+      "source": "Counterpoint Research 官网",
+      "url": "https://counterpointresearch.com/en/insights/india-smartphone-shipments-to-decline-for-second-successive-year-in-2027",
+      "factcheck": {
+        "status": "已核实",
+        "checked": "2026-12-23 18:05",
+        "sources": [
+          "Counterpoint Research"
+        ],
+        "points": [
+          {
+            "claim": "Counterpoint 预计印度智能手机出货量 2026 年同比降 17%、2027 年再降 4%，2027H1 仍将两位数下滑",
+            "verdict": "一致",
+            "source": "Counterpoint Research 官网",
+            "url": "https://counterpointresearch.com/en/insights/india-smartphone-shipments-to-decline-for-second-successive-year-in-2027"
+          },
+          {
+            "claim": "过去一年存储价格上涨约 5 倍；1.5 万卢比以下机型占比料从 2025 年逾 40% 降至 2027 年约 10%，2 万卢比以下从 62% 降至约 31%",
+            "verdict": "一致",
+            "source": "Counterpoint Research 官网",
+            "url": "https://counterpointresearch.com/en/insights/india-smartphone-shipments-to-decline-for-second-successive-year-in-2027"
+          }
+        ]
+      }
+    },
     {
       "id": "risk-2026-12-22-us-export-control-act-mofcom",
       "date": "2026-12-22",

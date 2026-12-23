@@ -2,40 +2,40 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-22-qtech-rally-insta360-drop",
-      "label": "丘钛科技（01478）",
-      "value": "3.79 港元",
-      "delta": "+8.29%",
-      "asof": "12-22",
-      "source": "新浪/腾讯/Yahoo",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-22-qtech-rally-insta360-drop",
-      "label": "影石创新（688775）",
-      "value": "108.60 元",
-      "delta": "−5.10%",
-      "asof": "12-22",
-      "source": "新浪财经",
+      "id": "2026-12-23-optics-stocks-broad-selloff",
+      "label": "联创电子（002036）",
+      "value": "3.98 元",
+      "delta": "−9.95%",
+      "asof": "12-23",
+      "source": "腾讯/Yahoo",
       "dir": -1
     },
     {
-      "id": "2026-12-22-qtech-rally-insta360-drop",
-      "label": "舜宇光学（02382）",
-      "value": "67.85 港元",
-      "delta": "+0.07%",
-      "asof": "12-22",
-      "source": "新浪/腾讯/Yahoo",
-      "dir": 1
+      "id": "2026-12-23-optics-stocks-broad-selloff",
+      "label": "玉晶光（3406）",
+      "value": "655 新台币",
+      "delta": "−7.75%",
+      "asof": "12-23",
+      "source": "TWSE/Yahoo",
+      "dir": -1
     },
     {
-      "id": "2026-12-21-huawei-mate-x8-z10-kit",
-      "label": "华为睿影 Z10 套装",
-      "value": "24,499 元",
-      "delta": "10 倍连续光变",
-      "asof": "12-21",
-      "source": "华为官网",
-      "dir": 1
+      "id": "2026-12-23-optics-stocks-broad-selloff",
+      "label": "大立光（3008）",
+      "value": "3,845 新台币",
+      "delta": "−7.46%",
+      "asof": "12-23",
+      "source": "TWSE/Yahoo",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-23-optics-stocks-broad-selloff",
+      "label": "舜宇光学（02382）",
+      "value": "65.20 港元",
+      "delta": "−3.91%",
+      "asof": "12-23",
+      "source": "腾讯/Yahoo",
+      "dir": -1
     }
   ]
 }
