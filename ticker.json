@@ -2,40 +2,40 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-23-optics-stocks-broad-selloff",
-      "label": "联创电子（002036）",
-      "value": "3.98 元",
-      "delta": "−9.95%",
-      "asof": "12-23",
-      "source": "腾讯/Yahoo",
-      "dir": -1
+      "id": "2026-12-22-idc-q3-handheld-smart-camera",
+      "label": "Q3 全球手持相机",
+      "value": "673 万台",
+      "delta": "+55% 同比",
+      "asof": "Q3 2026",
+      "source": "IDC",
+      "dir": 1
     },
     {
-      "id": "2026-12-23-optics-stocks-broad-selloff",
-      "label": "玉晶光（3406）",
-      "value": "655 新台币",
-      "delta": "−7.75%",
-      "asof": "12-23",
-      "source": "TWSE/Yahoo",
-      "dir": -1
+      "id": "2026-12-22-idc-q3-handheld-smart-camera",
+      "label": "大疆手持相机份额",
+      "value": "73%",
+      "delta": "+14 pct",
+      "asof": "Q3 2026",
+      "source": "IDC",
+      "dir": 1
     },
     {
-      "id": "2026-12-23-optics-stocks-broad-selloff",
-      "label": "大立光（3008）",
-      "value": "3,845 新台币",
-      "delta": "−7.46%",
-      "asof": "12-23",
-      "source": "TWSE/Yahoo",
-      "dir": -1
+      "id": "2026-12-22-idc-q3-handheld-smart-camera",
+      "label": "影石全景相机份额",
+      "value": "68%",
+      "delta": "+2 pct",
+      "asof": "Q3 2026",
+      "source": "IDC",
+      "dir": 1
     },
     {
-      "id": "2026-12-23-optics-stocks-broad-selloff",
-      "label": "舜宇光学（02382）",
-      "value": "65.20 港元",
-      "delta": "−3.91%",
-      "asof": "12-23",
-      "source": "腾讯/Yahoo",
-      "dir": -1
+      "id": "risk-2026-12-24-mofcom-2027-tradein-opt",
+      "label": "2026 以旧换新拉动",
+      "value": "超 2.4 万亿元",
+      "delta": "2027 优化延续",
+      "asof": "12-24",
+      "source": "商务部",
+      "dir": 1
     }
   ]
 }
