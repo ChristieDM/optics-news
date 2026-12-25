@@ -2,39 +2,48 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-25-ashare-optics-selloff",
+      "label": "影石创新 (688775)",
+      "value": "96.04 元",
+      "delta": "−10.91%",
+      "asof": "12/25 收盘",
+      "source": "Yahoo / 新浪",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-25-ashare-optics-selloff",
+      "label": "联创电子 (002036)",
+      "value": "3.60 元",
+      "delta": "−7.46%",
+      "asof": "12/25 收盘",
+      "source": "Yahoo / 新浪",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-25-ashare-optics-selloff",
+      "label": "蓝特光学 (688127)",
+      "value": "37.88 元",
+      "delta": "−5.37%",
+      "asof": "12/25 收盘",
+      "source": "Yahoo / 新浪",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-22-digitimes-2027-ai-glasses",
+      "label": "2027 AI 眼镜预测",
+      "value": "2,540 万副",
+      "delta": "+61%",
+      "asof": "12/22 补录",
+      "source": "DIGITIMES",
+      "dir": 1
+    },
+    {
       "id": "2026-12-22-idc-q3-handheld-smart-camera",
       "label": "Q3 全球手持相机",
       "value": "673 万台",
-      "delta": "+55% 同比",
-      "asof": "Q3 2026",
+      "delta": "+55%",
+      "asof": "12/22 报告",
       "source": "IDC",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-22-idc-q3-handheld-smart-camera",
-      "label": "大疆手持相机份额",
-      "value": "73%",
-      "delta": "+14 pct",
-      "asof": "Q3 2026",
-      "source": "IDC",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-22-idc-q3-handheld-smart-camera",
-      "label": "影石全景相机份额",
-      "value": "68%",
-      "delta": "+2 pct",
-      "asof": "Q3 2026",
-      "source": "IDC",
-      "dir": 1
-    },
-    {
-      "id": "risk-2026-12-24-mofcom-2027-tradein-opt",
-      "label": "2026 以旧换新拉动",
-      "value": "超 2.4 万亿元",
-      "delta": "2027 优化延续",
-      "asof": "12-24",
-      "source": "商务部",
       "dir": 1
     }
   ]
