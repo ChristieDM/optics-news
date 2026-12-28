@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 18:05（北京时间）",
+  "updated": "2026-12-28 18:10（北京时间）",
   "subs": [
     "政策与地缘",
     "上下游供应链",
@@ -7,6 +7,77 @@
     "竞争格局"
   ],
   "items": [
+    {
+      "id": "risk-2026-12-27-trump-export-control-law-jan1",
+      "date": "2026-12-27",
+      "sub": "政策与地缘",
+      "title": "特朗普表态对《2026 年出口管制现代化法案》不签署也不否决，法案将于 2027/1/1 自动成法",
+      "summary": "美国总统特朗普 12/27 在社交媒体表示，不会签署国会高票通过的《2026 年出口管制现代化法案》（称其「没有必要且严重损害中美关系」），但也明确不会动用否决权、放任其推进。美联社（PBS News）、CBS News 与《卫报》报道称，依美国宪法程序该法案将在无总统签字的情况下于 2027/1/1 正式生效，进一步收紧高端 AI 芯片对华出口管制。此前中国商务部与外交部已于 12/25 警告一旦落地必将坚决反制，中美科技与消费电子产供链摩擦升级风险抬升。",
+      "impact": "利空",
+      "severity": "高",
+      "source": "美联社（PBS News）/ CBS News / 卫报",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "next": "2027/1/1 法案正式成法，跟踪中方反制措施及对光学/半导体供应链的外溢影响",
+      "factcheck": {
+        "status": "已核实",
+        "checked": "2026-12-28 18:10",
+        "sources": [
+          "美联社（PBS News）",
+          "CBS News",
+          "卫报"
+        ],
+        "note": "已核对 PBS News（美联社）、CBS News 与《卫报》12/27 报道，特朗普不签不否决表态及法案 2027/1/1 自动成法时间一致。",
+        "points": [
+          {
+            "claim": "特朗普 12/27 表态不签署《2026 年出口管制现代化法案》，但亦不否决、允许其推进",
+            "verdict": "一致",
+            "source": "CBS News / 卫报",
+            "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+          },
+          {
+            "claim": "法案将在无总统签字情况下于 2027/1/1 正式成为法律",
+            "verdict": "一致",
+            "source": "美联社（PBS News）",
+            "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risk-2026-12-27-mofcom-us-trade-barrier-done",
+      "date": "2026-12-27",
+      "sub": "政策与地缘",
+      "title": "商务部宣布对美两起贸易壁垒调查如期完成，最终结论已依法形成并将「适时公布」",
+      "summary": "中国商务部新闻发言人 12/27 16:59 答记者问称，针对美方两起对华 301 调查，中方于今年 3/27 对美「破坏全球产供链」和「阻碍绿色产品贸易」对等发起的两起贸易壁垒调查（9/27 延期 3 个月至 12/27）目前已如期完成，商务部已依法得出最终调查结论，将「适时公布」。结论落地时点与反制范围尚待揭晓，若与美方 2027/1/1 芯片管制法案叠加发酵，可能加剧跨境贸易与供应链不确定性。",
+      "impact": "利空",
+      "severity": "中",
+      "source": "商务部官网 / 财联社",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html",
+      "next": "跟踪商务部何时正式公布两起对美贸易壁垒调查最终结论及配套措施",
+      "factcheck": {
+        "status": "已核实",
+        "checked": "2026-12-28 18:10",
+        "sources": [
+          "商务部官网",
+          "财联社"
+        ],
+        "note": "已核对商务部官网 12/27 16:59 原文与财联社电报，立案时间、延期至 12/27 及最终结论「适时公布」表述一致。",
+        "points": [
+          {
+            "claim": "商务部 3/27 对美「破坏全球产供链」和「阻碍绿色产品贸易」发起两起贸易壁垒调查，9/27 延期 3 个月至 12/27",
+            "verdict": "一致",
+            "source": "商务部官网",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html"
+          },
+          {
+            "claim": "截至 12/27 两案调查已如期完成，商务部已依法得出最终调查结论，将适时公布",
+            "verdict": "一致",
+            "source": "商务部官网 / 财联社",
+            "url": "https://www.cls.cn/detail/2573696"
+          }
+        ]
+      }
+    },
     {
       "id": "risk-2026-12-26-miit-2027-work-conf",
       "date": "2026-12-26",

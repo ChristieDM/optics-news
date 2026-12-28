@@ -2,48 +2,57 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-25-ashare-optics-selloff",
-      "label": "影石创新 (688775)",
-      "value": "96.04 元",
-      "delta": "−10.91%",
-      "asof": "12/25 收盘",
-      "source": "Yahoo / 新浪",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-25-ashare-optics-selloff",
-      "label": "联创电子 (002036)",
-      "value": "3.60 元",
-      "delta": "−7.46%",
-      "asof": "12/25 收盘",
-      "source": "Yahoo / 新浪",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-25-ashare-optics-selloff",
-      "label": "蓝特光学 (688127)",
-      "value": "37.88 元",
-      "delta": "−5.37%",
-      "asof": "12/25 收盘",
-      "source": "Yahoo / 新浪",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-22-digitimes-2027-ai-glasses",
-      "label": "2027 AI 眼镜预测",
-      "value": "2,540 万副",
-      "delta": "+61%",
-      "asof": "12/22 补录",
-      "source": "DIGITIMES",
+      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "label": "大立光 (3008)",
+      "value": "4,060 元",
+      "delta": "+4.91%",
+      "asof": "12/28 收盘",
+      "source": "Yahoo / StockWon",
       "dir": 1
     },
     {
-      "id": "2026-12-22-idc-q3-handheld-smart-camera",
-      "label": "Q3 全球手持相机",
-      "value": "673 万台",
-      "delta": "+55%",
-      "asof": "12/22 报告",
-      "source": "IDC",
+      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "label": "玉晶光 (3406)",
+      "value": "662 元",
+      "delta": "+1.85%",
+      "asof": "12/28 收盘",
+      "source": "Yahoo / StockWon",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "label": "舜宇光学 (2382)",
+      "value": "65.50 港元",
+      "delta": "−2.02%",
+      "asof": "12/28 收盘",
+      "source": "腾讯 / Yahoo",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "label": "高伟电子 (1415)",
+      "value": "19.46 港元",
+      "delta": "−5.07%",
+      "asof": "12/28 收盘",
+      "source": "腾讯 / Yahoo",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "label": "影石创新 (688775)",
+      "value": "90.05 元",
+      "delta": "−6.24%",
+      "asof": "12/28 收盘",
+      "source": "新浪 / Yahoo",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-22-fcc-ban-dji-whitelabel-xag",
+      "label": "FCC 禁售名单",
+      "value": "9家+极飞",
+      "delta": "60天后生效",
+      "asof": "12/22 补录",
+      "source": "FCC DA 26-1374",
       "dir": 1
     }
   ]
