@@ -2,57 +2,57 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-28-optics-stocks-postholiday-divergence",
-      "label": "大立光 (3008)",
-      "value": "4,060 元",
-      "delta": "+4.91%",
-      "asof": "12/28 收盘",
-      "source": "Yahoo / StockWon",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "id": "2026-12-29-tw-optics-rally-gseo-largan",
       "label": "玉晶光 (3406)",
-      "value": "662 元",
-      "delta": "+1.85%",
-      "asof": "12/28 收盘",
-      "source": "Yahoo / StockWon",
+      "value": "702 元",
+      "delta": "+6.04%",
+      "asof": "12/29 收盘",
+      "source": "Yahoo / 自由财经",
       "dir": 1
     },
     {
-      "id": "2026-12-28-optics-stocks-postholiday-divergence",
+      "id": "2026-12-29-tw-optics-rally-gseo-largan",
+      "label": "大立光 (3008)",
+      "value": "4,255 元",
+      "delta": "+4.80%",
+      "asof": "12/29 收盘",
+      "source": "Yahoo",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-29-tw-optics-rally-gseo-largan",
       "label": "舜宇光学 (2382)",
-      "value": "65.50 港元",
-      "delta": "−2.02%",
-      "asof": "12/28 收盘",
-      "source": "腾讯 / Yahoo",
-      "dir": -1
+      "value": "66.35 港元",
+      "delta": "+1.30%",
+      "asof": "12/29 收盘",
+      "source": "腾讯财经",
+      "dir": 1
     },
     {
-      "id": "2026-12-28-optics-stocks-postholiday-divergence",
-      "label": "高伟电子 (1415)",
-      "value": "19.46 港元",
-      "delta": "−5.07%",
-      "asof": "12/28 收盘",
-      "source": "腾讯 / Yahoo",
-      "dir": -1
+      "id": "2026-12-29-ofilm-optics-200m-capital-increase",
+      "label": "江西欧菲光学",
+      "value": "估值 20 亿",
+      "delta": "增资 2 亿",
+      "asof": "12/29 公告",
+      "source": "深交所公告",
+      "dir": 1
     },
     {
-      "id": "2026-12-28-optics-stocks-postholiday-divergence",
-      "label": "影石创新 (688775)",
-      "value": "90.05 元",
-      "delta": "−6.24%",
-      "asof": "12/28 收盘",
-      "source": "新浪 / Yahoo",
-      "dir": -1
+      "id": "2026-12-28-insta360-105m-mirrorless-gimbal-rd",
+      "label": "影石微单研发",
+      "value": "1.05 亿元",
+      "delta": "18个月建设",
+      "asof": "12/28 补录",
+      "source": "上交所公告",
+      "dir": 1
     },
     {
-      "id": "2026-12-22-fcc-ban-dji-whitelabel-xag",
-      "label": "FCC 禁售名单",
-      "value": "9家+极飞",
-      "delta": "60天后生效",
-      "asof": "12/22 补录",
-      "source": "FCC DA 26-1374",
+      "id": "2026-12-29-samsung-display-everysight-ar-oledos",
+      "label": "三星×Everysight",
+      "value": "RGB OLEDoS",
+      "delta": "2027H1原型",
+      "asof": "12/29 MOU",
+      "source": "Asia Today",
       "dir": 1
     }
   ]
