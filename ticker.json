@@ -2,57 +2,57 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
-      "id": "2026-12-29-tw-optics-rally-gseo-largan",
-      "label": "玉晶光 (3406)",
-      "value": "702 元",
-      "delta": "+6.04%",
-      "asof": "12/29 收盘",
-      "source": "Yahoo / 自由财经",
+      "id": "risk-2026-12-29-china-2027-tradein-no-phone",
+      "label": "2027 两新政策",
+      "value": "数码退国补",
+      "delta": "三大类聚焦",
+      "asof": "12/29 晚发布",
+      "source": "发改委 / 财政部",
       "dir": 1
     },
     {
-      "id": "2026-12-29-tw-optics-rally-gseo-largan",
-      "label": "大立光 (3008)",
-      "value": "4,255 元",
-      "delta": "+4.80%",
-      "asof": "12/29 收盘",
-      "source": "Yahoo",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-29-tw-optics-rally-gseo-largan",
+      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
       "label": "舜宇光学 (2382)",
-      "value": "66.35 港元",
-      "delta": "+1.30%",
-      "asof": "12/29 收盘",
-      "source": "腾讯财经",
+      "value": "66.50 港元",
+      "delta": "+0.23%",
+      "asof": "12/30 收盘",
+      "source": "Yahoo 财经",
       "dir": 1
     },
     {
-      "id": "2026-12-29-ofilm-optics-200m-capital-increase",
-      "label": "江西欧菲光学",
-      "value": "估值 20 亿",
-      "delta": "增资 2 亿",
-      "asof": "12/29 公告",
-      "source": "深交所公告",
+      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
+      "label": "联创电子 (002036)",
+      "value": "3.50 元",
+      "delta": "-5.41%",
+      "asof": "12/30 收盘",
+      "source": "Yahoo 财经",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
+      "label": "影石创新 (688775)",
+      "value": "83.87 元",
+      "delta": "-5.07%",
+      "asof": "12/30 收盘",
+      "source": "新浪财经",
+      "dir": -1
+    },
+    {
+      "id": "2026-12-30-largan-q4-earnings-call-jan7",
+      "label": "大立光 (3008)",
+      "value": "4,210 元",
+      "delta": "1/7 法说会",
+      "asof": "12/30 公告",
+      "source": "公开资讯观测站",
       "dir": 1
     },
     {
-      "id": "2026-12-28-insta360-105m-mirrorless-gimbal-rd",
-      "label": "影石微单研发",
-      "value": "1.05 亿元",
-      "delta": "18个月建设",
+      "id": "2026-12-28-pico-space-pro-open-sale",
+      "label": "PICO Space Pro",
+      "value": "15,999 元",
+      "delta": "全渠道现货",
       "asof": "12/28 补录",
-      "source": "上交所公告",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-29-samsung-display-everysight-ar-oledos",
-      "label": "三星×Everysight",
-      "value": "RGB OLEDoS",
-      "delta": "2027H1原型",
-      "asof": "12/29 MOU",
-      "source": "Asia Today",
+      "source": "PICO 官微",
       "dir": 1
     }
   ]
