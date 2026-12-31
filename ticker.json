@@ -2,57 +2,57 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-31-yearend-optics-rally-sunny-largan",
+      "label": "舜宇光学 (2382)",
+      "value": "68.95 港元",
+      "delta": "+3.68%",
+      "asof": "12/31 收官",
+      "source": "Yahoo / 长桥",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-31-yearend-optics-rally-sunny-largan",
+      "label": "大立光 (3008)",
+      "value": "4,355 元",
+      "delta": "+3.44%",
+      "asof": "12/31 封关",
+      "source": "TWSE MIS",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-31-yearend-optics-rally-sunny-largan",
+      "label": "丘钛科技 (1478)",
+      "value": "4.03 港元",
+      "delta": "+4.54%",
+      "asof": "12/31 收官",
+      "source": "Yahoo 财经",
+      "dir": 1
+    },
+    {
+      "id": "risk-2026-12-31-china-dec-pmi-495",
+      "label": "12 月制造业 PMI",
+      "value": "49.5%",
+      "delta": "出厂价 45.2%",
+      "asof": "12/31 发布",
+      "source": "国家统计局",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-30-yutong-buyback-and-gmo-replacement",
+      "label": "宇瞳光学 (300790)",
+      "value": "1.04 亿元",
+      "delta": "玻非扩产置换",
+      "asof": "12/30 晚公告",
+      "source": "证券时报 / 新浪",
+      "dir": 1
+    },
+    {
       "id": "risk-2026-12-29-china-2027-tradein-no-phone",
       "label": "2027 两新政策",
       "value": "数码退国补",
       "delta": "三大类聚焦",
       "asof": "12/29 晚发布",
       "source": "发改委 / 财政部",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
-      "label": "舜宇光学 (2382)",
-      "value": "66.50 港元",
-      "delta": "+0.23%",
-      "asof": "12/30 收盘",
-      "source": "Yahoo 财经",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
-      "label": "联创电子 (002036)",
-      "value": "3.50 元",
-      "delta": "-5.41%",
-      "asof": "12/30 收盘",
-      "source": "Yahoo 财经",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-30-a-share-optics-pullback-sunny-flat",
-      "label": "影石创新 (688775)",
-      "value": "83.87 元",
-      "delta": "-5.07%",
-      "asof": "12/30 收盘",
-      "source": "新浪财经",
-      "dir": -1
-    },
-    {
-      "id": "2026-12-30-largan-q4-earnings-call-jan7",
-      "label": "大立光 (3008)",
-      "value": "4,210 元",
-      "delta": "1/7 法说会",
-      "asof": "12/30 公告",
-      "source": "公开资讯观测站",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-28-pico-space-pro-open-sale",
-      "label": "PICO Space Pro",
-      "value": "15,999 元",
-      "delta": "全渠道现货",
-      "asof": "12/28 补录",
-      "source": "PICO 官微",
       "dir": 1
     }
   ]
