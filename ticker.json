@@ -2,6 +2,24 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "2026-12-30-himax-ces2027-frontlit-lcos-hx7820",
+      "label": "奇景光电 LCoS",
+      "value": "35 万尼特",
+      "delta": "250mW · 1.2lm",
+      "asof": "CES 2027 首发",
+      "source": "GlobeNewswire",
+      "dir": 1
+    },
+    {
+      "id": "risk-2026-12-31-mofcom-2027-export-dualuse-catalogs",
+      "label": "2027 出口许可目录",
+      "value": "43 种货物",
+      "delta": "1/1 正式实施",
+      "asof": "12/31 晚发布",
+      "source": "商务部 / 海关总署",
+      "dir": 1
+    },
+    {
       "id": "2026-12-31-yearend-optics-rally-sunny-largan",
       "label": "舜宇光学 (2382)",
       "value": "68.95 港元",
@@ -20,30 +38,12 @@
       "dir": 1
     },
     {
-      "id": "2026-12-31-yearend-optics-rally-sunny-largan",
-      "label": "丘钛科技 (1478)",
-      "value": "4.03 港元",
-      "delta": "+4.54%",
-      "asof": "12/31 收官",
-      "source": "Yahoo 财经",
-      "dir": 1
-    },
-    {
       "id": "risk-2026-12-31-china-dec-pmi-495",
       "label": "12 月制造业 PMI",
       "value": "49.5%",
       "delta": "出厂价 45.2%",
       "asof": "12/31 发布",
       "source": "国家统计局",
-      "dir": 1
-    },
-    {
-      "id": "2026-12-30-yutong-buyback-and-gmo-replacement",
-      "label": "宇瞳光学 (300790)",
-      "value": "1.04 亿元",
-      "delta": "玻非扩产置换",
-      "asof": "12/30 晚公告",
-      "source": "证券时报 / 新浪",
       "dir": 1
     },
     {
