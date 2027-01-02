@@ -2,21 +2,39 @@
   "label": "数据速览 · 摘自下方条目 · 非实时行情",
   "items": [
     {
+      "id": "risk-2026-12-29-shenzhen-wuhan-local-subsidy-2027",
+      "label": "深圳优品购",
+      "value": "补 500 元/件",
+      "delta": ">6000元机/眼镜",
+      "asof": "1/1–4/30 实施",
+      "source": "深圳市政府网",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-14-letinar-letinus-ces2027-polymer-optics",
+      "label": "LetinAR Letinus",
+      "value": "3.5mm · 8g",
+      "delta": "90%透光 · 25°FOV",
+      "asof": "CES 2027 首秀",
+      "source": "PR Newswire",
+      "dir": 1
+    },
+    {
+      "id": "2026-12-31-huawei-mate90-newyear-discount",
+      "label": "Mate 90 官降",
+      "value": "−500~1000 元",
+      "delta": "5499 元起",
+      "asof": "12/31–2/28",
+      "source": "IT之家 / 界面",
+      "dir": 1
+    },
+    {
       "id": "2026-12-30-himax-ces2027-frontlit-lcos-hx7820",
       "label": "奇景光电 LCoS",
       "value": "35 万尼特",
       "delta": "250mW · 1.2lm",
       "asof": "CES 2027 首发",
       "source": "GlobeNewswire",
-      "dir": 1
-    },
-    {
-      "id": "risk-2026-12-31-mofcom-2027-export-dualuse-catalogs",
-      "label": "2027 出口许可目录",
-      "value": "43 种货物",
-      "delta": "1/1 正式实施",
-      "asof": "12/31 晚发布",
-      "source": "商务部 / 海关总署",
       "dir": 1
     },
     {
@@ -31,28 +49,10 @@
     {
       "id": "2026-12-31-yearend-optics-rally-sunny-largan",
       "label": "大立光 (3008)",
-      "value": "4,355 元",
+      "value": "2,555 新台币",
       "delta": "+3.44%",
-      "asof": "12/31 封关",
-      "source": "TWSE MIS",
-      "dir": 1
-    },
-    {
-      "id": "risk-2026-12-31-china-dec-pmi-495",
-      "label": "12 月制造业 PMI",
-      "value": "49.5%",
-      "delta": "出厂价 45.2%",
-      "asof": "12/31 发布",
-      "source": "国家统计局",
-      "dir": 1
-    },
-    {
-      "id": "risk-2026-12-29-china-2027-tradein-no-phone",
-      "label": "2027 两新政策",
-      "value": "数码退国补",
-      "delta": "三大类聚焦",
-      "asof": "12/29 晚发布",
-      "source": "发改委 / 财政部",
+      "asof": "12/31 收官",
+      "source": "Yahoo 台股",
       "dir": 1
     }
   ]
